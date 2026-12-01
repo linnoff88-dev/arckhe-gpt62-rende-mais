@@ -1,8 +1,8 @@
 ï»¿# GPT-6.2 rende mais
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -23,7 +23,7 @@ As dicas estêÂ£o em [`DICAS.md`](DICAS.md) e os textos prontos, em [`prompt
 ## PeêÂ§a para a sua IA analisar o seu caso
 
 ```text
-Leia as dicas em https://github.com/linnoff88-dev/gpt62-rende-mais/blob/main/DICAS.md. Depois olhe como eu uso a IA aqui, incluindo as instruêÂ§êÂµes que jêÂ¡ existem, e me responda em linguagem simples: 1. Quais dicas resolvem um problema real meu? 2. Alguma instruêÂ§êÂ£o minha atrapalha o GPT-6.2? 3. O que vocêÂª mudaria primeiro? NêÂ£o mude nada ainda. Se nêÂ£o conseguir abrir o link ou ver as minhas instruêÂ§êÂµes, diga o que devo colar aqui. Mostre o plano e espere eu dizer sim.
+Leia as dicas em https://github.com/linnoff88-dev/arckhe-gpt62-rende-mais/blob/main/DICAS.md. Depois olhe como eu uso a IA aqui, incluindo as instruêÂ§êÂµes que jêÂ¡ existem, e me responda em linguagem simples: 1. Quais dicas resolvem um problema real meu? 2. Alguma instruêÂ§êÂ£o minha atrapalha o GPT-6.2? 3. O que vocêÂª mudaria primeiro? NêÂ£o mude nada ainda. Se nêÂ£o conseguir abrir o link ou ver as minhas instruêÂ§êÂµes, diga o que devo colar aqui. Mostre o plano e espere eu dizer sim.
 ```
 
 ## Baseado em publicaêÂ§êÂµes da OpenAI
@@ -81,6 +81,6 @@ MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

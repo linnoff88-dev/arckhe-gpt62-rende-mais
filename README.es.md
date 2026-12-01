@@ -17,7 +17,7 @@ Los consejos están en [`DICAS.md`](DICAS.md) y los textos listos para usar, en 
 ## Pídele a tu IA que analice tu caso
 
 ```text
-Lee los consejos en https://github.com/linnoff88-dev/gpt62-rende-mais/blob/main/DICAS.md. Después revisa cómo uso la IA aquí, incluidas las instrucciones que ya existen, y respóndeme en lenguaje sencillo: 1. ¿Qué consejos resuelven un problema real mío? 2. ¿Alguna instrucción mía dificulta el uso de GPT-6.2? 3. ¿Qué cambiarías primero? Todavía no cambies nada. Si no puedes abrir el enlace o ver mis instrucciones, dime qué debo pegar aquí. Muéstrame el plan y espera a que te diga que sí.
+Lee los consejos en https://github.com/linnoff88-dev/arckhe-gpt62-rende-mais/blob/main/DICAS.md. Después revisa cómo uso la IA aquí, incluidas las instrucciones que ya existen, y respóndeme en lenguaje sencillo: 1. ¿Qué consejos resuelven un problema real mío? 2. ¿Alguna instrucción mía dificulta el uso de GPT-6.2? 3. ¿Qué cambiarías primero? Todavía no cambies nada. Si no puedes abrir el enlace o ver mis instrucciones, dime qué debo pegar aquí. Muéstrame el plan y espera a que te diga que sí.
 ```
 
 ## Basado en publicaciones de OpenAI

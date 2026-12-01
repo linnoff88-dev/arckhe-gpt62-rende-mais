@@ -17,7 +17,7 @@ The tips are in [`DICAS.md`](DICAS.md), and the ready-to-use text is in [`prompt
 ## Ask your AI to analyze your situation
 
 ```text
-Read the tips at https://github.com/linnoff88-dev/gpt62-rende-mais/blob/main/DICAS.md. Then look at how I use AI here, including the instructions already in place, and explain in plain language: 1. Which tips solve a real problem for me? 2. Does any of my instructions get in GPT-6.2’s way? 3. What would you change first? Don’t change anything yet. If you can’t open the link or see my instructions, tell me what to paste here. Show me the plan and wait for me to say yes.
+Read the tips at https://github.com/linnoff88-dev/arckhe-gpt62-rende-mais/blob/main/DICAS.md. Then look at how I use AI here, including the instructions already in place, and explain in plain language: 1. Which tips solve a real problem for me? 2. Does any of my instructions get in GPT-6.2’s way? 3. What would you change first? Don’t change anything yet. If you can’t open the link or see my instructions, tell me what to paste here. Show me the plan and wait for me to say yes.
 ```
 
 ## Based on OpenAI publications

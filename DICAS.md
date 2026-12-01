@@ -29,7 +29,7 @@ Coleçêo viva, com a mesma numeraçêo do guia. Cada dica traz data, situaçêo
 
 ## Como entra uma dica nova
 
-Abra uma [issue](https://github.com/linnoff88-dev/gpt62-rende-mais/issues/new?template=dica.md) com o que fez, em qual modelo e o que mudou. Ela entra aqui depois de conferida em documento oficial ou num teste registrado.
+Abra uma [issue](https://github.com/linnoff88-dev/arckhe-gpt62-rende-mais/issues/new?template=dica.md) com o que fez, em qual modelo e o que mudou. Ela entra aqui depois de conferida em documento oficial ou num teste registrado.
 
 ## Documentos oficiais
 

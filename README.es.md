@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GPT-6.2 rinde más](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![GPT-6.2 rinde más](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt62-rende-mais/
 
 ## Qué es
 
@@ -10,7 +10,7 @@ GPT-6.2 rinde más es una colección viva de consejos para aprovechar mejor Astr
 
 ## 📖 Guía
 
-**https://linnoff88-dev.github.io/
+**https://linnoff88-dev.github.io/arckhe-gpt62-rende-mais/
 
 Los consejos están en [`DICAS.md`](DICAS.md) y los textos listos para usar, en [`prompts/`](prompts/) (ambos en portugués; el texto en español está en la guía).
 

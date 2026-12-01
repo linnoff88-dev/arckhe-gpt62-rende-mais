@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GPT-6.2 Does More](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![GPT-6.2 Does More](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt62-rende-mais/
 
 ## What it is
 
@@ -10,7 +10,7 @@ GPT-6.2 Does More is a living collection of tips for getting better results with
 
 ## 📖 Guide
 
-**https://linnoff88-dev.github.io/
+**https://linnoff88-dev.github.io/arckhe-gpt62-rende-mais/
 
 The tips are in [`DICAS.md`](DICAS.md), and the ready-to-use text is in [`prompts/`](prompts/) (both in Portuguese; the English text is in the guide).
 

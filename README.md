@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GPT-6.2 rende mais](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt62-rende-mais/guia/)
+[![GPT-6.2 rende mais](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt62-rende-mais/guia/index.html)
 
 ## O que é
 
